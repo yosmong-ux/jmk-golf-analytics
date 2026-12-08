@@ -12,7 +12,7 @@
 <h2>현재 톱3</h2><div id="podium" class="podium"></div>
 <nav class="tabs" aria-label="대회 메뉴"><button data-tab="rank" aria-selected="true">전체 순위</button><button data-tab="shot" aria-selected="false">샷 맵</button><button data-tab="rec" aria-selected="false">기록</button></nav>
 <section id="tab-rank"><p class="tip">⌄ 선수를 누르면 스코어카드 · 분석 · 맞대결이 열립니다</p><div class="table-frame" id="rankFrame"><div class="scroll" id="rankScroll"><table class="rank-table"><colgroup><col class="rankwidth"><col class="namewidth"><col span="7"></colgroup><thead><tr id="rankHead"></tr></thead><tbody id="rankBody"></tbody></table></div><span class="scroll-hint" aria-hidden="true">›</span></div></section>
-<section id="tab-shot" hidden><div class="small-row"><h2 style="border:0;margin:0" id="mapTitle">하이원 CC · 1번 홀</h2><span id="mapStatus" class="fine"></span></div><div class="hole-pick" id="holePick"></div><div class="course-map-progress" id="courseMapProgress" role="status">18홀 지도 연결 준비 중</div><div class="map-nav18"><button id="prevHole">◀ 이전 홀</button><button id="nextHole">다음 홀 ▶</button></div><div class="map-controls"><label for="mapPlayer">선수</label><select id="mapPlayer"></select><button id="mapReplace">선수 선택</button><button id="mapAdd">비교 추가</button><button id="mapLoad">샷 조회</button><button id="mapPlay">▶ 재생</button></div><div class="map-players" id="mapPlayers"></div><div class="map-grid"><div><div class="course-map-views" aria-label="지도 표시"><button id="showCourseMap" aria-pressed="true">코스 지도</button><button id="showRelativeMap" aria-pressed="false">샷 좌표</button><button id="showBothMaps" aria-pressed="false">지도 + 샷</button></div><div id="courseMapPanel" class="course-map-panel"><div id="courseMapImage" aria-live="polite"></div><div id="courseMapInfo" class="course-map-info"></div></div><div id="relativeMapPanel" hidden><div class="map-box" id="shotMap"></div><p class="map-note">티 위치 기준 상대 좌표입니다. 코스 이미지와 좌표 보정이 확인되지 않아 실제 지도와 겹쳐 표시하지 않습니다. 연결선은 실제 비행 궤적이 아닙니다.</p></div><details id="courseMapHelp" class="course-map-help" hidden><summary>코스 지도 연결 도움말</summary><p>자동으로 골프존 코스 상세번호를 찾지 못한 경우, 하이원 CC 공식 코스소개 주소를 한 번 입력하면 18홀을 자동 연결합니다. 하이원 CC 공식 코스소개 페이지인지 확인한 뒤 입력하세요. 홀별 Par가 대회 스코어카드와 일치해야 표시합니다.</p><a href="https://www.golfzon.com/course/list/R" target="_blank" rel="noopener noreferrer">골프존 코스소개에서 하이원 CC 찾기</a><input id="courseLinkInput" type="url" placeholder="https://www.golfzon.com/course/detail/…" aria-label="하이원 CC 공식 코스소개 주소"><button id="courseLinkApply">코스 지도 연결</button><button id="courseMapRetry">다시 조회</button><p id="courseMapHelpStatus" role="status"></p><div id="courseShare" hidden><p>지도 연결 주소를 공유하면 다른 참가자도 별도 입력 없이 이용할 수 있습니다.</p><input id="courseShareUrl" readonly aria-label="지도 연결 공유 주소"><button id="copyCourseShare">주소 복사</button></div></details><div class="shot-legend" id="legend"></div></div><div id="shotStats"></div></div><div id="mapCourse"></div></section>
+<section id="tab-shot" hidden><div class="small-row"><h2 style="border:0;margin:0" id="mapTitle">하이원 CC · 1번 홀</h2><span id="mapStatus" class="fine"></span></div><div class="hole-pick" id="holePick"></div><div class="course-map-progress" id="courseMapProgress" role="status">18홀 지도 연결 준비 중</div><div class="map-nav18"><button id="prevHole">◀ 이전 홀</button><button id="nextHole">다음 홀 ▶</button></div><div class="map-controls"><label for="mapPlayer">선수</label><select id="mapPlayer"></select><button id="mapReplace">선수 선택</button><button id="mapAdd">비교 추가</button><button id="mapLoad">샷 조회</button><button id="mapPlay">▶ 재생</button></div><div class="map-players" id="mapPlayers"></div><div class="map-grid"><div><div class="course-map-views" aria-label="지도 표시"><button id="showCourseMap" aria-pressed="true">코스 지도</button><button id="showRelativeMap" aria-pressed="false">샷 좌표</button><button id="showBothMaps" aria-pressed="false">지도 + 샷</button></div><div id="courseMapPanel" class="course-map-panel"><div id="courseMapImage" aria-live="polite"></div><div id="courseMapInfo" class="course-map-info"></div></div><div id="relativeMapPanel" hidden><div class="map-box" id="shotMap"></div><p class="map-note">티 위치 기준 상대 좌표입니다. 코스 이미지와 좌표 보정이 확인되지 않아 실제 지도와 겹쳐 표시하지 않습니다. 연결선은 실제 비행 궤적이 아닙니다.</p></div><details id="courseMapHelp" class="course-map-help" hidden><summary>코스 지도 연결 도움말</summary><p>하이원 CC 공식 코스 주소가 기본으로 등록되어 있습니다. 지도 연결에 실패하면 다시 조회를 눌러 주세요. 홀별 Par가 대회 스코어카드와 일치할 때만 지도를 표시합니다.</p><a href="https://www.golfzon.com/course/detail/102555905" target="_blank" rel="noopener noreferrer">골프존 하이원 CC 코스소개</a><input id="courseLinkInput" type="url" placeholder="https://www.golfzon.com/course/detail/…" aria-label="하이원 CC 공식 코스소개 주소"><button id="courseLinkApply">코스 지도 연결</button><button id="courseMapRetry">다시 조회</button><p id="courseMapHelpStatus" role="status"></p><div id="courseShare" hidden><p>지도 연결 주소를 공유하면 다른 참가자도 별도 입력 없이 이용할 수 있습니다.</p><input id="courseShareUrl" readonly aria-label="지도 연결 공유 주소"><button id="copyCourseShare">주소 복사</button></div></details><div class="shot-legend" id="legend"></div></div><div id="shotStats"></div></div><div id="mapCourse"></div></section>
 <section id="tab-rec" hidden><h3 id="holeinTitle">홀인원</h3><div id="holein" class="record-list"></div><h3>롱기 · 니어</h3><div class="two"><div><b id="longTitle">롱기스트</b><div id="longList" class="record-list"></div></div><div><b id="nearTitle">니어리스트</b><div id="nearList" class="record-list"></div></div></div><h3>多기록</h3><div class="seg" id="multiSeg"><button data-kind="best" class="on">한 라운드 최다</button><button data-kind="accumulation">대회 누적</button></div><div id="multi" class="record-grid"></div><h3>이벤트 상 <small class="event-sub">베스트 라운드 기준</small></h3><div id="events" class="record-grid"></div><p class="fine">OB·페널티·티샷 표준편차는 상세 샷 조회가 필요한 선수의 기록만 집계합니다.</p><button id="eventShots">전체 선수 상세 샷 추가 조회</button><span id="eventProgress" class="fine"></span></section>
 <footer class="foot"><a href="https://www.golfzon.com/tournament/glf/view?wtm_code=1287009" target="_blank" rel="noopener noreferrer">골프존 공식 대회 기록</a> · 베스트 라운드 기준</footer></main>
 <div id="photoZoom" class="overlay" hidden><img id="zoomImg" alt="선수 프로필 사진"><strong id="zoomName"></strong><button id="zoomClose">닫기</button></div>
@@ -110,11 +110,12 @@ async function getShots(m,no,g){const key=keyFor(m.p)+'|'+no;if(shotCache.has(ke
 $('eventShots').onclick=async()=>{if(busy||shotBusy||eventBusy||!validMode())return;eventBusy=true;shotBusy=true;const g=gen,jobs=allMetrics().flatMap(m=>m.holes.map(h=>({m,no:h.no}))).filter(x=>!shotCache.has(keyFor(x.m.p)+'|'+x.no));let count=0;$('eventShots').disabled=true;try{await pool(jobs,async({m,no})=>{if(g!==gen)return;try{await getShots(m,no,g)}catch{}$('eventProgress').textContent=' '+(++count)+'/'+jobs.length+'홀 확인'})}finally{eventBusy=false;shotBusy=false;$('eventShots').disabled=false;renderEvents();renderRank()}};
 function syncMapSelect(){const s=$('mapPlayer'),prev=s.value;s.replaceChildren();for(const p of rows){const o=el('option',label(p));o.value=p.key;s.append(o)}if(player(prev))s.value=prev;else if(mapKeys.length)s.value=mapKeys[0]}
 const palette=['#1264cb','#d94732','#267b3f','#925ac7'];
-// Maps are fetched only for a course ID obtained from the verified tournament metadata,
-// or a user-supplied official course link. No other course ID or map is hard-coded.
+// High1 course ID from the organizer's official Golfzon course-introduction URL.
+// Map images are still validated against the tournament scorecards before display.
 const COURSE_API='https://lobby.golfzon.com/v1/dotcom/courses/course/';
 const COURSE_IMAGE='https://i.gzcdn.net/images/cc';
-let courseMaps=null,courseMapState='idle',courseMapError='',courseMapPromise=null,courseMapIdentity=null,courseMapView='both',manualCourseId=null,courseImageKey=null;
+const HIGH1_COURSE_ID='102555905';
+let courseMaps=null,courseMapState='idle',courseMapError='',courseMapPromise=null,courseMapIdentity=null,courseMapView='both',manualCourseId=HIGH1_COURSE_ID,courseImageKey=null;
 let imageStates=[],preloadToken=0;
 const courseIdFields=['ccCode','ccId','courseCode','courseId','ccSeq','courseSeq'];
 function readCardCourseHint(si){
@@ -143,9 +144,9 @@ function shareCourseId(id){
 $('copyCourseShare').onclick=async()=>{const v=$('courseShareUrl').value;try{await navigator.clipboard.writeText(v);$('courseMapHelpStatus').textContent='주소 복사 완료'}catch(e){$('courseShareUrl').focus();$('courseShareUrl').select();$('courseMapHelpStatus').textContent='선택된 주소를 복사해 주세요'}};
 
 const high1Name=v=>/^(?:하이원(?:cc|컨트리클럽|리조트)?|high1(?:cc|resort|countryclub)?)(?:[-–·/().]*(?:mountain|valley|마운틴|밸리))*$/.test(canon(v));
-const validCourseId=v=>/^100\d{6}$/.test(String(v??''))?String(v):null;
-// Only the public course ID can be remembered. No player ID, scores or map positions are persisted.
-try{manualCourseId=validCourseId(new URLSearchParams(location.search).get('course'))||validCourseId(localStorage.getItem('jmk-high1-course-id'))}catch(e){}
+const validCourseId=v=>/^\d{9}$/.test(String(v??''))?String(v):null;
+// The organizer supplied the fixed course ID. Do not replace it with stale URL or browser settings.
+$('courseLinkInput').value='https://www.golfzon.com/course/detail/'+HIGH1_COURSE_ID;
 function findCourseId(meta){
  const entries=[...(Array.isArray(meta?.ccInfo)?meta.ccInfo:[]),...(meta&&typeof meta==='object'?[meta]:[])];
  const ids=new Set();
@@ -190,8 +191,8 @@ function renderCourseMapImage(){
  const im=el('img');im.alt='하이원 CC '+mapHole+'번 홀 골프존 코스 지도';im.referrerPolicy='no-referrer';im.decoding='async';im.addEventListener('error',()=>{if(courseImageKey!==key)return;im.replaceWith(el('div','지도 이미지 연결 실패 · 샷 좌표는 계속 확인할 수 있습니다.','empty'));$('courseMapHelp').hidden=false},{once:true});im.src=h.image;host.append(im);
  const tees=[['Black',h.black],['Blue',h.blue],['White',h.white],['Red',h.red]].filter(x=>x[1]!==null).map(x=>x[0]+' '+x[1]+'m');
  if(tees.length)info.append(el('p',tees.join(' · ')));
- info.append(el('p','골프존 홀별 공략도 · 샷 좌표는 별도 탭에서 재생합니다.'));if(manualCourseId)info.append(el('p','직접 지정한 코스 주소 · 홀별 Par 대조 완료'));
- $('courseMapHelp').hidden=!manualCourseId;$('courseMapHelpStatus').textContent='';
+ info.append(el('p','골프존 홀별 공략도 · 샷 좌표는 별도 탭에서 재생합니다.'));if(manualCourseId)info.append(el('p','홀별 Par 대조 완료'));
+ $('courseMapHelp').hidden=true;$('courseMapHelpStatus').textContent='';
 }
 async function ensureCourseMaps(force=false){
  if(!validMode())return;
@@ -210,13 +211,13 @@ async function ensureCourseMaps(force=false){
    const d=await request(id+'/details/hole-info',g,COURSE_API,true);
    const maps=normalizeCourseMaps(d,pars,manual);
    if(g!==gen||courseMapIdentity!==identity)return;
-   courseMaps=maps;courseMapState='ready';courseMapError='';preload18(maps);if(manualCourseId)shareCourseId(id);
+   courseMaps=maps;courseMapState='ready';courseMapError='';preload18(maps);
  }catch(e){if(g!==gen||courseMapIdentity!==identity)return;courseMapState='error';courseMapError=e.message;$('courseMapHelpStatus').textContent=e.message;}finally{courseMapPromise=null;if(g!==gen&&courseMapState==='loading'){courseMapState='idle';courseImageKey=null}updateImageProgress();if(tab==='shot'){renderCourseMapImage();if(g!==gen)ensureCourseMaps()}}})();
  return courseMapPromise;
 }
 $('showCourseMap').onclick=()=>{setCourseMapView('course');ensureCourseMaps()};$('showRelativeMap').onclick=()=>setCourseMapView('relative');$('showBothMaps').onclick=()=>{setCourseMapView('both');ensureCourseMaps()};setCourseMapView('both');
 $('courseMapRetry').onclick=()=>{courseImageKey=null;ensureCourseMaps(true)};
-$('courseLinkApply').onclick=()=>{try{const u=new URL($('courseLinkInput').value.trim());const m=u.pathname.match(/^\/course\/detail\/(100\d{6})\/?$/);if(u.protocol!=='https:'||!['www.golfzon.com','golfzon.com'].includes(u.hostname)||!m)throw Error('골프존 공식 코스소개 주소를 입력해 주세요.');manualCourseId=m[1];$('courseMapHelpStatus').textContent='연결 확인 중';ensureCourseMaps(true)}catch(e){$('courseMapHelpStatus').textContent=e.message}};
+$('courseLinkApply').onclick=()=>{try{const u=new URL($('courseLinkInput').value.trim());const m=u.pathname.match(/^\/course\/detail\/(\d{9})\/?$/);if(u.protocol!=='https:'||!['www.golfzon.com','golfzon.com'].includes(u.hostname)||!m||m[1]!==HIGH1_COURSE_ID)throw Error('등록된 하이원 CC 공식 코스소개 주소를 확인해 주세요.');manualCourseId=HIGH1_COURSE_ID;$('courseMapHelpStatus').textContent='연결 확인 중';ensureCourseMaps(true)}catch(e){$('courseMapHelpStatus').textContent=e.message}};
 
 function stopPlay(){clearInterval(playTimer);playTimer=null;$('mapPlay').textContent='▶ 재생'}
 function selectMapHole(h){if(!Number.isInteger(h)||h<1||h>18)return;mapHole=h;mapResult=[];stopPlay();playStep=Infinity;renderMap();loadMap()}
